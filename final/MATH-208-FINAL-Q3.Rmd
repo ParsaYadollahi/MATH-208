@@ -4,8 +4,6 @@ output:
   pdf_document: default
   html_document: default
 ---
-260869949 \newline
-Prsa Yadollahi \newline
 MATH 208 - Final \newline
 
 
